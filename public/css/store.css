@@ -1,0 +1,39 @@
+:root{ --bg:#f6ebe5; --ink:#1f2a30; --muted:#5c6a73; --accent:#fcb0b4; --card:#ffffff; }
+.container{max-width:1100px;margin:0 auto;padding:0 16px;}
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+body{color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Inter,Arial,"Noto Sans"}
+
+/* Hero */
+.page-hero{background:var(--bg);padding:28px 0;}
+.page-title{margin:6px 0 0;font-size:clamp(26px,3.2vw,34px);font-weight:850;line-height:1.15;letter-spacing:.2px}
+.page-sub{margin:8px 0 0;color:var(--muted);font-size:15.5px}
+.breadcrumb{color:var(--muted);font-size:14px}
+.breadcrumb a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--accent)}
+.breadcrumb a:hover{color:var(--accent)}
+
+/* Header block */
+.store-head{padding:20px 0;border-bottom:1px solid #eee;background:#fff}
+.sh-row{display:flex;gap:18px;align-items:flex-start}
+.sh-cover{width:260px;height:180px;object-fit:cover;border-radius:14px;background:#f7f7f7;box-shadow:0 10px 24px rgba(0,0,0,.06)}
+.sh-meta{flex:1 1 auto}
+.sh-name{margin:0 0 8px;font-size:clamp(22px,2.4vw,28px);font-weight:850;letter-spacing:.2px}
+.sh-info{margin:0;padding:0;list-style:none;color:var(--ink)}
+.sh-info li{margin:6px 0}
+.sh-info a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--accent)}
+.sh-info a:hover{color:var(--accent)}
+.sh-actions{margin-top:12px}
+.btn{
+	display:inline-block;border:0;border-radius:10px;padding:10px 14px;font-weight:800;background:var(--accent);color:#1b1b1b;cursor:pointer;
+	box-shadow:0 8px 18px rgba(252,176,180,.35);text-decoration:none
+}
+
+/* Map */
+.store-map{padding:20px 0 46px;background:#fff}
+.map-wrap{height:420px;border-radius:16px;overflow:hidden;box-shadow:0 14px 28px rgba(0,0,0,.07);background:#f7f7f7}
+#map, .map-wrap iframe{width:100%;height:100%;display:block}
+
+@media (max-width:720px){
+	.sh-row{flex-direction:column;align-items:center;text-align:center}
+	.sh-cover{width:100%;height:220px}
+	.sh-info a{border-bottom:none}
+}

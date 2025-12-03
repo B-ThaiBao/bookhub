@@ -1,0 +1,83 @@
+:root{ --bg:#f6ebe5; --ink:#1f2a30; --muted:#5c6a73; --accent:#fcb0b4; --card:#ffffff; }
+.container{max-width:1100px;margin:0 auto;padding:0 16px;}
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+body{color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Inter,Arial,"Noto Sans"}
+
+.page-hero{background:var(--bg);padding:28px 0}
+.page-title{margin:6px 0 0;font-size:clamp(26px,3.2vw,34px);font-weight:850;line-height:1.15;letter-spacing:.2px}
+.page-sub{margin:8px 0 0;color:var(--muted);font-size:15.5px}
+
+.as-wrap{padding:18px 0 40px}
+
+/* Alerts */
+.alert{
+	border-radius:12px; padding:12px 14px; margin-bottom:12px; font-weight:600;
+	box-shadow:0 10px 24px rgba(0,0,0,.06);
+}
+.alert--ok{ background:#e9f7ef; color:#1f5f3b; border:1px solid #c8ebd6; }
+.alert--err{ background:#fff2f2; color:#7b3037; border:1px solid #ffd7db; }
+
+/* Grid trái (form) – phải (recent) */
+.as-grid{ display:grid; gap:16px; grid-template-columns: 1.2fr .8fr; }
+@media (max-width: 900px){ .as-grid{ grid-template-columns: 1fr; } }
+
+/* Card */
+.card{
+	background:var(--card); border-radius:16px; padding:16px;
+	box-shadow:0 12px 26px rgba(0,0,0,.06);
+}
+
+/* Form fields */
+.field{ display:grid; gap:8px; margin-bottom:12px; }
+.field.two{ grid-template-columns: 1fr 1fr; gap:10px; }
+@media (max-width: 640px){ .field.two{ grid-template-columns: 1fr; } }
+
+.field label{ font-size:13px; text-transform:uppercase; color:#8c8f92; font-weight:800; letter-spacing:.3px; }
+.req{ color:#b33946; }
+.hint{ color:var(--muted); font-size:13px; }
+
+.field input{
+	width:100%; padding:12px 14px; border:1px solid #e9e9e9; border-radius:12px; font-size:15.5px;
+	transition: box-shadow .15s, border-color .15s;
+}
+.field input:focus{
+	outline:none; border-color:#d77a80; box-shadow:0 0 0 3px rgba(252,176,180,.25);
+}
+
+.actions{ display:flex; gap:10px; flex-wrap:wrap; margin-top:10px; }
+.btn{
+	display:inline-block; border:0; border-radius:12px; padding:11px 16px; font-weight:800;
+	background:var(--accent); color:#1b1b1b; text-decoration:none; cursor:pointer;
+	box-shadow:0 8px 18px rgba(252,176,180,.35);
+	transition: transform .12s, box-shadow .2s, filter .15s;
+}
+.btn:hover{ transform:translateY(-1px); filter:brightness(1.02); box-shadow:0 12px 26px rgba(252,176,180,.4); }
+.btn-ghost{ background:#fff; color:var(--ink); border:1px solid #eee; box-shadow:none; }
+.btn-ghost:hover{ background:#fff7f8; border-color:#f6c4c8; }
+
+/* Map preview – đặt dưới form inputs */
+.map-card{ background:#fff; border-radius:14px; padding:12px; box-shadow:0 10px 24px rgba(0,0,0,.06); margin-top:6px; }
+.map-head{ display:flex; align-items:center; justify-content:space-between; margin-bottom:8px; }
+.link{ color:var(--ink); text-decoration:none; border-bottom:1px dotted var(--accent); }
+.link:hover{ color:var(--accent); }
+.map-frame{ border-radius:12px; overflow:hidden; background:#f7f7f7; }
+.map-frame iframe{ width:100%; height:260px; border:0; display:block; }
+.map-hint{ color:var(--muted); font-size:12.5px; margin-top:6px; }
+
+/* Recent list (cột phải) */
+.card-head{ display:flex; align-items:center; justify-content:space-between; margin-bottom:8px; }
+.card-head h3{ margin:0; font-size:18px; font-weight:850; }
+.muted{ color:var(--muted); }
+
+.store-list{ list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+.store-item{
+	display:grid; grid-template-columns: 1fr auto auto; align-items:center; gap:10px;
+	padding:10px 12px; border-radius:12px; border:1px solid #f3d7da; background:#fff;
+	transition: background .2s, box-shadow .2s, transform .12s;
+}
+.store-item:hover{ background:rgba(252,176,180,.08); box-shadow:0 8px 20px rgba(252,176,180,.18); transform:translateX(2px); }
+.store-item .name{ font-weight:800; text-decoration: none !important; }
+.store-item .addr{ font-size:12.8px; }
+.mini-link{ color:#7a4b4e; text-decoration:none; border-bottom:1px dotted #f6c4c8; text-decoration: none !important; }
+.mini-link:hover{ color:#1b1b1b; }
+.store-item .id{ color:#8b6a6c; font-size:12px; }

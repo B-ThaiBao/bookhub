@@ -1,0 +1,36 @@
+:root{
+	/* dùng lại palette ở trên nếu đã khai báo */
+	--bg: #f6ebe5; --ink:#2e3f48; --muted:#64707b;
+}
+
+/* ===== Footer ===== */
+.site-footer{
+	background: var(--bg);
+	border-top: 1px solid rgba(0,0,0,.05);
+	flex-shrink: 0;
+}
+
+.site-footer__wrap{
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 18px 20px;           /* chiều cao footer */
+}
+
+.site-footer__text{
+	margin: 0;
+	text-align: center;
+	color: var(--muted);
+	font-size: 14px;
+	letter-spacing: .2px;
+}
+
+.site-footer__text strong{
+	color: var(--ink);
+	font-weight: 800;
+}
+
+.site-footer__text span{
+	display:inline-block;
+	transform: translateY(.5px);
+	color: #d56b76;               /* trái tim */
+}

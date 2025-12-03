@@ -1,0 +1,63 @@
+:root{
+	--bg:#f6ebe5; --ink:#1f2a30; --muted:#5c6a73; --accent:#fcb0b4; --card:#ffffff;
+}
+
+/* Full-height center */
+.nf-wrap{
+	min-height: calc(100dvh - 140px); /* chừa header+footer ước lượng; chỉnh nếu cần */
+	display: grid;
+	place-items: center;
+	padding: 24px 16px;
+	background: #fff;
+}
+
+.nf-card{
+	text-align: center;
+	max-width: 640px;
+	background: var(--card);
+	border-radius: 16px;
+	padding: clamp(20px, 4vw, 36px);
+	box-shadow: 0 14px 28px rgba(0,0,0,.06);
+}
+
+.nf-illust{
+	width: min(520px, 80vw);
+	height: auto;
+	display: block;
+	margin: 0 auto 14px;
+}
+
+.nf-title{
+	margin: 6px 0 6px;
+	color: var(--ink);
+	font-weight: 850;
+	font-size: clamp(22px, 3.2vw, 28px);
+	letter-spacing: .2px;
+}
+
+.nf-sub{
+	margin: 0 0 16px;
+	color: var(--muted);
+	font-size: 15.5px;
+}
+
+.btn.nf-btn{
+	display: inline-block;
+	border: 0;
+	border-radius: 12px;
+	padding: 11px 16px;
+	font-weight: 800;
+	background: var(--accent);
+	color: #1b1b1b;
+	text-decoration: none;
+	box-shadow: 0 8px 18px rgba(252,176,180,.35);
+	transition: transform .12s ease, box-shadow .2s ease, filter .15s ease;
+}
+.btn.nf-btn:hover{
+	transform: translateY(-1px);
+	filter: brightness(1.02);
+	box-shadow: 0 12px 26px rgba(252,176,180,.4);
+}
+
+/* Tinh chỉnh nếu muốn trang chiếm full viewport (kể cả khi nội dung ngắn) */
+html, body { height: 100%; }

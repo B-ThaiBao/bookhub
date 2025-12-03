@@ -1,0 +1,90 @@
+/* ===== Global typography (add near top) ===== */
+:root{
+	--bg:#f6ebe5; --ink:#1f2a30; --muted:#5c6a73; --accent:#fcb0b4; --card:#ffffff;
+}
+html {
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	text-rendering: optimizeLegibility;
+}
+body {
+	color: var(--ink);
+	letter-spacing: 0.1px;
+}
+
+/* ===== Hero / headers ===== */
+.page-hero{background:var(--bg);padding:28px 0;}
+.page-title{
+	margin:6px 0 0;
+	font-size: clamp(26px, 3.2vw, 34px);
+	font-weight: 850;
+	line-height: 1.15;
+	letter-spacing: 0.2px;
+}
+.page-sub{margin-top:8px;color:var(--muted);font-size: 15.5px}
+
+/* ===== Author header ===== */
+.author-header{padding:22px 0;border-bottom:1px solid #eee;background:#fff}
+.ah-row{display:flex;gap:18px;align-items:flex-start}
+.ah-avatar{
+	width:104px;height:104px;border-radius:50%;object-fit:cover;
+	border:3px solid rgba(0,0,0,.06);background:#f7f7f7; box-shadow:0 6px 14px rgba(0,0,0,.06);
+}
+.ah-meta h2{
+	margin:0 0 6px;
+	font-size: clamp(22px, 2.6vw, 28px);
+	font-weight: 850;
+	letter-spacing: 0.2px;
+}
+.ah-bio{
+	margin:0; line-height:1.65; color: var(--ink);
+	font-size: 16px;
+}
+
+/* ===== Books grid ===== */
+.author-books{padding:22px 0 42px}
+.ab-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.ab-head h3{
+	margin:0;
+	font-size: clamp(18px, 2.2vw, 22px);
+	font-weight: 800;
+	letter-spacing: 0.2px;
+}
+
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+@media (max-width:1200px){ .grid{grid-template-columns:repeat(4,1fr)} }
+@media (max-width:960px){ .grid{grid-template-columns:repeat(3,1fr)} }
+@media (max-width:680px){ .grid{grid-template-columns:repeat(2,1fr)} }
+@media (max-width:420px){ .grid{grid-template-columns:1fr} }
+
+.p-card{
+	background:var(--card);border-radius:16px;
+	box-shadow:0 14px 28px rgba(0,0,0,.07);
+	overflow:hidden;display:flex;flex-direction:column;padding:12px;
+	transition: transform .12s ease, box-shadow .2s ease;
+}
+.p-card:hover{ transform: translateY(-2px); box-shadow:0 18px 36px rgba(0,0,0,.09); }
+
+.p-card .thumb{display:block;border-radius:12px;overflow:hidden;background:#f7f7f7}
+.p-card img{width:100%;height:200px;object-fit:cover;display:block}
+
+.p-title{margin:12px 0 6px;font-size: 16.5px;line-height:1.35;font-weight: 750; letter-spacing: .15px}
+.p-title a{color:var(--ink);text-decoration:none}
+.p-title a:hover{color:var(--accent)}
+
+.p-meta{display:flex;align-items:center;gap:8px}
+.price{
+	font-weight: 850;
+	color: var(--ink);
+	font-size: 16.5px;
+}
+
+/* Breadcrumba subtle */
+.breadcrumb{color:var(--muted);font-size:14px}
+.breadcrumb a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--accent)}
+.breadcrumb a:hover{color:var(--accent)}
+
+/* Mobile author header tweak */
+@media (max-width:640px){
+	.ah-row{flex-direction:column;align-items:center;text-align:center}
+}
